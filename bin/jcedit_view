@@ -1,0 +1,16 @@
+#!/bin/bash
+
+# JCedit limited viewer launcher script
+# Jefferson Lab - CODA Group
+
+if [ -z "$CODA" ]; then
+    echo "Error: CODA environment variable is not set"
+    exit 1
+fi
+
+CLASSPATH="$CODA/common/jar/*:$CODA/common/jar/jena/*"
+
+java -cp "$CLASSPATH" \
+    -Xms200m -Xmx500m \
+    -Dcom.sun.management.jmxremote \
+    org.jlab.coda.cedit.cooldesktop.CDesktopLimited "$@"

@@ -1,0 +1,145 @@
+/*
+ * Copyright (c) 2016. Jefferson Lab (JLab). All rights reserved. Permission
+ * to use, copy, modify, and distribute this software and its documentation for
+ * educational, research, and not-for-profit purposes, without fee and without a
+ * signed licensing agreement.
+ *
+ * IN NO EVENT SHALL JLAB BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL
+ * INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING
+ * OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN IF JLAB HAS
+ * BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *
+ * JLAB SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+ * THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+ * PURPOSE. THE CLARA SOFTWARE AND ACCOMPANYING DOCUMENTATION, IF ANY,
+ * PROVIDED HEREUNDER IS PROVIDED "AS IS". JLAB HAS NO OBLIGATION TO PROVIDE
+ * MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+ *
+ * This software was developed under the United States Government license.
+ * For more information contact author at gurjyan@jlab.org
+ * Department of Experimental Nuclear Physics, Jefferson Lab.
+ */
+
+plugins {
+    id 'java'
+}
+
+group = 'org.jlab.coda'
+version = '1.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JAXB dependencies (required for Java 11+)
+    implementation 'com.sun.istack:istack-commons-runtime:3.0.11'
+    implementation 'javax.activation:javax.activation-api:1.2.0'
+    implementation 'javax.xml.bind:jaxb-api:2.3.0'
+    implementation 'com.sun.xml.bind:jaxb-core:2.3.0'
+    implementation 'com.sun.xml.bind:jaxb-impl:2.3.0'
+    implementation 'org.glassfish.jaxb:jaxb-runtime:2.3.1'
+
+    // Local Jena jar (custom/bundled version)
+    implementation files('lib/jena.jar')
+
+    // Jena library jars from lib/jena directory
+    implementation fileTree(dir: 'lib/jena', include: '*.jar')
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src']
+        }
+        resources {
+            srcDirs = ['src']
+            include '**/*.properties'
+            include '**/*.xml'
+            include '**/*.gif'
+            include '**/*.png'
+            include '**/*.jpeg'
+            include '**/*.jpg'
+            include '**/*.html'
+            include '**/*.dtd'
+            include '**/*.tld'
+        }
+    }
+}
+
+jar {
+    archiveBaseName = 'dppd'
+    archiveVersion = 'v1.0'
+
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+clean {
+    delete 'out'
+    delete 'dppd-v1.0.jar'
+}
+
+// Task to install jar and scripts to CODA directory
+task install(dependsOn: jar) {
+    doLast {
+        def codaEnv = System.getenv('CODA')
+        if (!codaEnv) {
+            throw new GradleException('CODA environment variable is not set')
+        }
+
+        def jarDir = "${codaEnv}/common/jar"
+        def jenaJarDir = "${codaEnv}/common/jar/jena"
+        def binDir = "${codaEnv}/bin"
+
+        // Create directories if they don't exist
+        file(jarDir).mkdirs()
+        file(jenaJarDir).mkdirs()
+        file(binDir).mkdirs()
+
+        // Copy project jar file
+        copy {
+            from jar.archiveFile
+            into jarDir
+        }
+        println "Installed ${jar.archiveFileName.get()} to ${jarDir}"
+
+        // Copy runtime dependencies (JAXB jars from Maven)
+        copy {
+            from configurations.runtimeClasspath.filter { !it.path.contains('/lib/') }
+            into jarDir
+        }
+        println "Installed dependencies to ${jarDir}"
+
+        // Copy local lib jars
+        copy {
+            from 'lib'
+            into jarDir
+            include '*.jar'
+        }
+
+        // Copy local jena jars
+        copy {
+            from 'lib/jena'
+            into jenaJarDir
+            include '*.jar'
+        }
+        println "Installed Jena jars to ${jenaJarDir}"
+
+        // Copy launcher scripts
+        copy {
+            from 'bin/dppd', 'bin/dppd_view'
+            into binDir
+            fileMode 0755
+        }
+        println "Installed scripts to ${binDir}"
+    }
+}

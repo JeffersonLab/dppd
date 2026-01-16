@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="17.0.9" class="java.beans.XMLDecoder">
+ <object class="com.jformdesigner.model.FormModel">
+  <void property="contentType">
+   <string>form/swing</string>
+  </void>
+  <void property="root">
+   <object class="com.jformdesigner.model.FormRoot">
+    <void method="add">
+     <object class="com.jformdesigner.model.FormWindow">
+      <string>javax.swing.JFrame</string>
+      <object class="com.jformdesigner.model.FormLayoutManager">
+       <class>org.jdesktop.layout.GroupLayout</class>
+       <void method="setProperty">
+        <string>$horizontalGroup</string>
+        <string>par l {seq l {space :p::p, par l {seq {comp panel3:::::x, space :p::p}, seq {comp panel1:::::x, space :::p}, seq t {space :0:0:x, comp okButton:::p::p, space :::p, comp clearButton:::p::p, space :::p, comp cancelButton:::p::p, space :p:4:p}, seq l {space :p:8:p, comp separator1:::::x, space :::p}, comp panel2::l:::x}}}</string>
+       </void>
+       <void method="setProperty">
+        <string>$verticalGroup</string>
+        <string>par l {seq l {space :::p, comp panel1:::p::p, space :::p, comp panel2:::p::p, space :::p, comp panel3:::p::p, space :::p, comp separator1:::p::p, space :::p, par b {comp okButton::b:p::p, comp clearButton::b:p::p, comp cancelButton::b:p::p}, space :::x}}</string>
+       </void>
+      </object>
+      <void method="setProperty">
+       <string>title</string>
+       <string>Output</string>
+      </void>
+      <void method="setProperty">
+       <string>resizable</string>
+       <boolean>false</boolean>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormContainer">
+        <string>javax.swing.JPanel</string>
+        <object class="com.jformdesigner.model.FormLayoutManager">
+         <class>org.jdesktop.layout.GroupLayout</class>
+         <void method="setProperty">
+          <string>$horizontalGroup</string>
+          <string>par l {seq t {space :::p, par t {comp scrollPane1:::::x, seq t {comp label1:::p::p, space :::p, comp nameTextField:::::x, space s:::p, comp label2:::p::p, space :::p, comp transportClassComboBox:::p:87:p}, seq l {comp label3:::p::p, space :0:0:x}}, space :::p}}</string>
+         </void>
+         <void method="setProperty">
+          <string>$verticalGroup</string>
+          <string>par l {seq l {par b {comp transportClassComboBox::b:p::p, comp label2::b:p::p, comp label1::b:p::p, comp nameTextField::b:p::p}, space :::p, comp label3:::p::p, space :::p, comp scrollPane1:::p:105:p, space :::x}}</string>
+         </void>
+        </object>
+        <void method="setProperty">
+         <string>border</string>
+         <object class="javax.swing.border.TitledBorder">
+          <string>General</string>
+         </object>
+        </void>
+        <void property="name">
+         <string>panel1</string>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Type</string>
+          </void>
+          <void property="name">
+           <string>label2</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JComboBox</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.DefaultComboBoxModel">
+            <void property="selectedItem">
+             <string>Et</string>
+            </void>
+            <void method="addElement">
+             <string>Et</string>
+            </void>
+            <void method="addElement">
+             <string>File</string>
+            </void>
+            <void method="addElement">
+             <string>Debug</string>
+            </void>
+            <void method="addElement">
+             <string>None</string>
+            </void>
+           </object>
+          </void>
+          <void method="setProperty">
+           <string>action</string>
+           <object class="com.jformdesigner.model.FormReference">
+            <string>action5</string>
+           </object>
+          </void>
+          <void property="name">
+           <string>transportClassComboBox</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Name</string>
+          </void>
+          <void property="name">
+           <string>label1</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JTextField</string>
+          <void property="name">
+           <string>nameTextField</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Description</string>
+          </void>
+          <void property="name">
+           <string>label3</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormContainer">
+          <string>javax.swing.JScrollPane</string>
+          <object class="com.jformdesigner.model.FormLayoutManager">
+           <class>javax.swing.JScrollPane</class>
+          </object>
+          <void property="name">
+           <string>scrollPane1</string>
+          </void>
+          <void method="add">
+           <object class="com.jformdesigner.model.FormComponent">
+            <string>javax.swing.JTextArea</string>
+            <void property="name">
+             <string>descriptionTextArea</string>
+            </void>
+           </object>
+          </void>
+         </object>
+        </void>
+       </object>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormContainer">
+        <string>javax.swing.JPanel</string>
+        <object class="com.jformdesigner.model.FormLayoutManager">
+         <class>org.jdesktop.layout.GroupLayout</class>
+         <void method="setProperty">
+          <string>$horizontalGroup</string>
+          <string>par l {seq {space :::p, par l {comp etNameLabel:::p::p, seq l {par l {comp etTcpPortLabel::l:p::p, comp etHostLabel::l:p::p}, space :::p, par t:::p {comp etHostTextField::l:::x:3, seq l {comp etTcpPortSpinner:::p:69:p, space :::p, comp etUdpPortLabel:::p::p, space :::p, comp etUdpPortSpinner:::p:69:p, space u:::p, comp etMAddressLabel:::p::p, space :::p, comp mAddressTextField:::::x}, seq l {comp etNameTextField:::p:230:p, space :p:40:p, comp etConnectionMethodLabel:::p::p, space :::p, comp connectionMethodComboBox:::p::p}}}}, space :::p}}</string>
+         </void>
+         <void method="setProperty">
+          <string>$verticalGroup</string>
+          <string>par l {seq l {space :::p, par b {comp etNameLabel::b:p::p, comp etNameTextField::b:p::p, comp etConnectionMethodLabel::b:p::p, comp connectionMethodComboBox::b:p::p}, space :::p, par b {comp etHostLabel::b:p::p, comp etHostTextField::b:::x:1}, space :::p, par b {comp etTcpPortLabel::b:p::p, comp etTcpPortSpinner::b:p::p, comp etUdpPortLabel::b:p::p, comp etUdpPortSpinner::b:p::p, comp etMAddressLabel::b:p::p, comp mAddressTextField::b:p::p}, space :p:15:p}}</string>
+         </void>
+        </object>
+        <void method="setProperty">
+         <string>border</string>
+         <object class="javax.swing.border.TitledBorder">
+          <string>ET</string>
+         </object>
+        </void>
+        <void property="name">
+         <string>panel2</string>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>ET Name</string>
+          </void>
+          <void property="name">
+           <string>etNameLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JTextField</string>
+          <void method="setProperty">
+           <string>enabled</string>
+           <boolean>false</boolean>
+          </void>
+          <void property="name">
+           <string>etNameTextField</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Host</string>
+          </void>
+          <void property="name">
+           <string>etHostLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JTextField</string>
+          <void property="name">
+           <string>etHostTextField</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>TCP Port</string>
+          </void>
+          <void property="name">
+           <string>etTcpPortLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>UDP Port</string>
+          </void>
+          <void property="name">
+           <string>etUdpPortLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Method</string>
+          </void>
+          <void property="name">
+           <string>etConnectionMethodLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JComboBox</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.DefaultComboBoxModel">
+            <void property="selectedItem">
+             <string>direct</string>
+            </void>
+            <void method="addElement">
+             <string>direct</string>
+            </void>
+            <void method="addElement">
+             <string>mcast</string>
+            </void>
+           </object>
+          </void>
+          <void method="setProperty">
+           <string>action</string>
+           <object class="com.jformdesigner.model.FormReference">
+            <string>action8</string>
+           </object>
+          </void>
+          <void property="name">
+           <string>connectionMethodComboBox</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>mAddress</string>
+          </void>
+          <void property="name">
+           <string>etMAddressLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JTextField</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>239.200.0.0</string>
+          </void>
+          <void property="name">
+           <string>mAddressTextField</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JSpinner</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.SpinnerNumberModel">
+            <int>23911</int>
+            <int>1</int>
+            <int>99999</int>
+            <int>1</int>
+           </object>
+          </void>
+          <void property="name">
+           <string>etTcpPortSpinner</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JSpinner</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.SpinnerNumberModel">
+            <int>23912</int>
+            <int>1</int>
+            <int>99999</int>
+            <int>1</int>
+           </object>
+          </void>
+          <void property="name">
+           <string>etUdpPortSpinner</string>
+          </void>
+         </object>
+        </void>
+       </object>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormContainer">
+        <string>javax.swing.JPanel</string>
+        <object class="com.jformdesigner.model.FormLayoutManager">
+         <class>org.jdesktop.layout.GroupLayout</class>
+         <void method="setProperty">
+          <string>$horizontalGroup</string>
+          <string>par l {seq l {space :p::p, comp fileNameLabel:::p::p, space :p::p, par l {comp fileNameTextField:::::x, seq l {par l {comp FileTypeLabel:::p::p, comp fileTypeComboBox::l:p:91:p, comp compressionCheckBox::l:p::p}, space :p:76:p, par l {comp FileTypeLabel2:::p::p, comp fileInternalBuffer::l:p:123:p, seq l {comp compressionModeComboBox:::p:74:p, space :::p, comp label4:::p::p}}, par l {seq {space :p:100:p, par l {comp fileSplitSpinner:::p:106:p, comp fileSplitLabel:::p::p}}, seq l {space :p:74:p, comp compressionThreadsSpinner:::p:74:p, space :::p, comp label5:::p::p}}, space :p:37:p}}, space :::p}}</string>
+         </void>
+         <void method="setProperty">
+          <string>$verticalGroup</string>
+          <string>par l {seq l {par b {comp fileNameLabel::b:p::p, comp fileNameTextField::b:p::p}, space s:::p, par b {comp FileTypeLabel::b:p::p, comp FileTypeLabel2::b:p::p, comp fileSplitLabel::b:p::p}, space :::p, par b {comp fileTypeComboBox::b:p::p, comp fileInternalBuffer::b:p::p, comp fileSplitSpinner::b:p::p}, space s:::p, par l {comp compressionCheckBox:::p::p, par b {comp compressionModeComboBox::b:p::p, comp compressionThreadsSpinner::b:p::p, comp label4::b:p::p, comp label5::b:p::p}}, space ::10:x}}</string>
+         </void>
+        </object>
+        <void method="setProperty">
+         <string>border</string>
+         <object class="javax.swing.border.TitledBorder">
+          <string>File</string>
+         </object>
+        </void>
+        <void property="name">
+         <string>panel3</string>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Name</string>
+          </void>
+          <void property="name">
+           <string>fileNameLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JTextField</string>
+          <void property="name">
+           <string>fileNameTextField</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Split x 10MB</string>
+          </void>
+          <void property="name">
+           <string>fileSplitLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JSpinner</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.SpinnerNumberModel">
+            <int>200</int>
+            <int>0</int>
+            <int>1000000</int>
+            <int>1</int>
+           </object>
+          </void>
+          <void property="name">
+           <string>fileSplitSpinner</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Type</string>
+          </void>
+          <void property="name">
+           <string>FileTypeLabel</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JComboBox</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.DefaultComboBoxModel">
+            <void property="selectedItem">
+             <string>coda</string>
+            </void>
+            <void method="addElement">
+             <string>coda</string>
+            </void>
+            <void method="addElement">
+             <string>binary</string>
+            </void>
+            <void method="addElement">
+             <string>ascii</string>
+            </void>
+           </object>
+          </void>
+          <void property="name">
+           <string>fileTypeComboBox</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JComboBox</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.DefaultComboBoxModel">
+            <void property="selectedItem">
+             <string>100</string>
+            </void>
+            <void method="addElement">
+             <string>100</string>
+            </void>
+            <void method="addElement">
+             <string>600</string>
+            </void>
+            <void method="addElement">
+             <string>1800</string>
+            </void>
+            <void method="addElement">
+             <string>3000</string>
+            </void>
+            <void method="addElement">
+             <string>6000</string>
+            </void>
+           </object>
+          </void>
+          <void property="name">
+           <string>fileInternalBuffer</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Internal Buffer [MB]</string>
+          </void>
+          <void property="name">
+           <string>FileTypeLabel2</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JCheckBox</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Compression</string>
+          </void>
+          <void method="setProperty">
+           <string>selected</string>
+           <boolean>true</boolean>
+          </void>
+          <void property="name">
+           <string>compressionCheckBox</string>
+          </void>
+          <void method="addEvent">
+           <object class="com.jformdesigner.model.FormEvent">
+            <string>javax.swing.event.ChangeListener</string>
+            <string>stateChanged</string>
+            <string>compressionCheckBoxStateChanged</string>
+            <boolean>true</boolean>
+           </object>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent" id="FormComponent0">
+          <string>javax.swing.JComboBox</string>
+          <void method="setProperty">
+           <string>model</string>
+           <object class="javax.swing.DefaultComboBoxModel">
+            <void property="selectedItem">
+             <string>NoC</string>
+            </void>
+            <void method="addElement">
+             <string>NoC</string>
+            </void>
+            <void method="addElement">
+             <string>LZ4</string>
+            </void>
+            <void method="addElement">
+             <string>LZ4+</string>
+            </void>
+            <void method="addElement">
+             <string>GZIP</string>
+            </void>
+           </object>
+          </void>
+          <void property="name">
+           <string>compressionModeComboBox</string>
+          </void>
+          <void method="auxiliary">
+           <void method="setProperty">
+            <string>JavaCodeGenerator.postInitCode</string>
+            <string>compressionModeComboBox.setSelectedIndex(1);</string>
+           </void>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Mode</string>
+          </void>
+          <void property="name">
+           <string>label4</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JSpinner</string>
+          <void property="name">
+           <string>compressionThreadsSpinner</string>
+          </void>
+         </object>
+        </void>
+        <void method="add">
+         <object class="com.jformdesigner.model.FormComponent">
+          <string>javax.swing.JLabel</string>
+          <void method="setProperty">
+           <string>text</string>
+           <string>Threads</string>
+          </void>
+          <void property="name">
+           <string>label5</string>
+          </void>
+         </object>
+        </void>
+       </object>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormComponent">
+        <string>javax.swing.JSeparator</string>
+        <void property="name">
+         <string>separator1</string>
+        </void>
+       </object>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormComponent">
+        <string>javax.swing.JButton</string>
+        <void method="setProperty">
+         <string>action</string>
+         <object class="com.jformdesigner.model.FormReference">
+          <string>action1</string>
+         </object>
+        </void>
+        <void property="name">
+         <string>cancelButton</string>
+        </void>
+       </object>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormComponent">
+        <string>javax.swing.JButton</string>
+        <void method="setProperty">
+         <string>action</string>
+         <object class="com.jformdesigner.model.FormReference">
+          <string>action2</string>
+         </object>
+        </void>
+        <void property="name">
+         <string>clearButton</string>
+        </void>
+       </object>
+      </void>
+      <void method="add">
+       <object class="com.jformdesigner.model.FormComponent">
+        <string>javax.swing.JButton</string>
+        <void method="setProperty">
+         <string>action</string>
+         <object class="com.jformdesigner.model.FormReference">
+          <string>action3</string>
+         </object>
+        </void>
+        <void method="setProperty">
+         <string>text</string>
+         <string>Ok</string>
+        </void>
+        <void property="name">
+         <string>okButton</string>
+        </void>
+       </object>
+      </void>
+      <void property="name">
+       <string>this</string>
+      </void>
+     </object>
+     <object class="com.jformdesigner.model.FormLayoutConstraints">
+      <null/>
+      <void method="setProperty">
+       <string>location</string>
+       <object class="java.awt.Point">
+        <int>20</int>
+        <int>5</int>
+       </object>
+      </void>
+      <void method="setProperty">
+       <string>size</string>
+       <object class="java.awt.Dimension">
+        <int>625</int>
+        <int>615</int>
+       </object>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.jformdesigner.model.FormNonVisual" id="FormNonVisual0">
+      <string>javax.swing.AbstractAction</string>
+      <void method="setProperty">
+       <string>$action.Name</string>
+       <string>Cancel</string>
+      </void>
+      <void method="auxiliary">
+       <void method="setProperty">
+        <string>JavaCodeGenerator.className</string>
+        <string>CancelAction</string>
+       </void>
+      </void>
+      <void property="name">
+       <string>action1</string>
+      </void>
+     </object>
+     <object class="com.jformdesigner.model.FormLayoutConstraints">
+      <null/>
+      <void method="setProperty">
+       <string>location</string>
+       <object class="java.awt.Point">
+        <int>5</int>
+        <int>680</int>
+       </object>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.jformdesigner.model.FormNonVisual" id="FormNonVisual1">
+      <string>javax.swing.AbstractAction</string>
+      <void method="setProperty">
+       <string>$action.Name</string>
+       <string>Clear</string>
+      </void>
+      <void method="auxiliary">
+       <void method="setProperty">
+        <string>JavaCodeGenerator.className</string>
+        <string>ClearAction</string>
+       </void>
+      </void>
+      <void property="name">
+       <string>action2</string>
+      </void>
+     </object>
+     <object class="com.jformdesigner.model.FormLayoutConstraints">
+      <null/>
+      <void method="setProperty">
+       <string>location</string>
+       <object class="java.awt.Point">
+        <int>65</int>
+        <int>680</int>
+       </object>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.jformdesigner.model.FormNonVisual" id="FormNonVisual2">
+      <string>javax.swing.AbstractAction</string>
+      <void method="setProperty">
+       <string>$action.Name</string>
+       <string>Ok</string>
+      </void>
+      <void method="auxiliary">
+       <void method="setProperty">
+        <string>JavaCodeGenerator.className</string>
+        <string>OkAction</string>
+       </void>
+      </void>
+      <void property="name">
+       <string>action3</string>
+      </void>
+     </object>
+     <object class="com.jformdesigner.model.FormLayoutConstraints">
+      <null/>
+      <void method="setProperty">
+       <string>location</string>
+       <object class="java.awt.Point">
+        <int>125</int>
+        <int>680</int>
+       </object>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.jformdesigner.model.FormNonVisual" id="FormNonVisual3">
+      <string>javax.swing.AbstractAction</string>
+      <void method="setProperty">
+       <string>$action.Name</string>
+       <string>transport</string>
+      </void>
+      <void method="auxiliary">
+       <void method="setProperty">
+        <string>JavaCodeGenerator.className</string>
+        <string>TransportClassChanged</string>
+       </void>
+      </void>
+      <void property="name">
+       <string>action5</string>
+      </void>
+     </object>
+     <object class="com.jformdesigner.model.FormLayoutConstraints">
+      <null/>
+      <void method="setProperty">
+       <string>location</string>
+       <object class="java.awt.Point">
+        <int>185</int>
+        <int>680</int>
+       </object>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.jformdesigner.model.FormNonVisual" id="FormNonVisual4">
+      <string>javax.swing.AbstractAction</string>
+      <void method="setProperty">
+       <string>$action.Name</string>
+       <string>dm</string>
+      </void>
+      <void method="auxiliary">
+       <void method="setProperty">
+        <string>JavaCodeGenerator.className</string>
+        <string>DirectMcastAction</string>
+       </void>
+      </void>
+      <void property="name">
+       <string>action8</string>
+      </void>
+     </object>
+     <object class="com.jformdesigner.model.FormLayoutConstraints">
+      <null/>
+      <void method="setProperty">
+       <string>location</string>
+       <object class="java.awt.Point">
+        <int>5</int>
+        <int>730</int>
+       </object>
+      </void>
+     </object>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>
